@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="724" viewBox="0 0 1200 724" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title>用自然语言调用AI助手的八大光谱处理功能</title>
+<defs><linearGradient id="ocean" x2="1" y2=".2"><stop stop-color="#02272b"/><stop offset="1" stop-color="#07504b"/></linearGradient></defs>
+<rect width="1200" height="724" rx="24" fill="#edf6f3"/>
+<path d="M24 0H1176Q1200 0 1200 24V230H0V24Q0 0 24 0" fill="url(#ocean)"/>
+<g fill="none" stroke="#6bffdc" stroke-width="1.6" opacity=".18"><path d="M805 51 Q920 52 961 25 T1070 23 T1210 12"/><path d="M805 55 Q920 56 961 30 T1070 29 T1210 16"/><path d="M805 59 Q920 60 961 35 T1070 35 T1210 20"/><path d="M805 63 Q920 64 961 40 T1070 41 T1210 24"/><path d="M805 67 Q920 68 961 45 T1070 47 T1210 28"/><path d="M805 71 Q920 72 961 50 T1070 53 T1210 32"/><path d="M805 75 Q920 76 961 55 T1070 59 T1210 36"/><path d="M805 79 Q920 80 961 60 T1070 65 T1210 40"/><path d="M805 83 Q920 84 961 65 T1070 71 T1210 44"/><path d="M805 87 Q920 88 961 70 T1070 77 T1210 48"/></g>
+<text x="40" y="59" font-size="37" font-weight="700" fill="#fff">用自然语言告诉AI，你想怎样处理光谱</text>
+<path d="M147 82h981q18 0 18 18v18l12 18H147q-16 0-16-16V98q0-16 16-16" fill="#a6f8d9"/>
+<text x="158" y="118" font-size="25" fill="#062f30"><tspan font-weight="700">你</tspan><tspan dx="24">整理这批玉米光谱，标出异常样本，提取红边特征，再匹配高分五号波段。</tspan></text>
+<path d="M63 152h905q16 0 16 16v22q0 16-16 16H34l12-18v-20q0-16 17-16" fill="#17474a" stroke="#478184"/>
+<text x="67" y="188" font-size="25" fill="#fff"><tspan font-weight="700" fill="#88f4ce">AI</tspan><tspan dx="22">我会先核对仪器和采集场景，再按需处理，交付数据表和质控清单。</tspan></text>
+<g transform="translate(30 258)">
+<rect width="273" height="206" rx="19" fill="#fff" stroke="#cfe4df"/>
+<g transform="translate(17 12) scale(.87)" stroke="#007961" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h19l7 7h30v32H8z" fill="#c4f5e4"/><path d="M17 20V10h31l8 8v9M16 47h8l6-10 8 16 6-10h12"/></g>
+<text x="246" y="49" font-size="24" font-weight="700" fill="#007961" text-anchor="end">01</text>
+<text x="22" y="105" font-size="26" font-weight="700" fill="#062f30">多仪器数据读取</text>
+<g font-size="21" fill="#365759"><text x="22" y="148">ASD与奥谱天成</text><text x="22" y="180">批量读取多种格式</text></g></g>
+<g transform="translate(319 258)">
+<rect width="273" height="206" rx="19" fill="#fff" stroke="#cfe4df"/>
+<g transform="translate(17 12) scale(.87)" stroke="#216694" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 49l31-9 31 9-31 11z" fill="#d6eeff"/><path d="M11 10l19 26m-12-3 12 3 1-12M41 36l19-26m-12 2 12-2 1 12"/></g>
+<text x="246" y="49" font-size="24" font-weight="700" fill="#216694" text-anchor="end">02</text>
+<text x="22" y="105" font-size="26" font-weight="700" fill="#062f30">反射率计算</text>
+<g font-size="21" fill="#365759"><text x="22" y="148">读取内嵌白板参比</text><text x="22" y="180">计算目标相对反射率</text></g></g>
+<g transform="translate(608 258)">
+<rect width="273" height="206" rx="19" fill="#fff" stroke="#cfe4df"/>
+<g transform="translate(17 12) scale(.87)" stroke="#007961" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M5 52h12l5-9 5 7 6-31 5 10 5-18 6 16 6-6 12 1" opacity=".32"/><path d="M5 57c17 0 21 1 26-14S37 25 49 25s12 7 18 7"/></g>
+<text x="246" y="49" font-size="24" font-weight="700" fill="#007961" text-anchor="end">03</text>
+<text x="22" y="105" font-size="26" font-weight="700" fill="#062f30">光谱校正</text>
+<g font-size="21" fill="#365759"><text x="22" y="148">校正拼接台阶</text><text x="22" y="180">修复跳点，分段平滑</text></g></g>
+<g transform="translate(897 258)">
+<rect width="273" height="206" rx="19" fill="#fff" stroke="#cfe4df"/>
+<g transform="translate(17 12) scale(.87)" stroke="#a55a06" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="30" cy="30" r="22" fill="#fff1cf"/><path d="M46 46l16 16M19 30l8 8 15-16"/></g>
+<text x="246" y="49" font-size="24" font-weight="700" fill="#a55a06" text-anchor="end">04</text>
+<text x="22" y="105" font-size="26" font-weight="700" fill="#062f30">智能质量检查</text>
+<g font-size="21" fill="#365759"><text x="22" y="148">标记异常反射率</text><text x="22" y="180">筛查疑似白板样本</text></g></g>
+<g transform="translate(30 480)">
+<rect width="273" height="206" rx="19" fill="#fff" stroke="#cfe4df"/>
+<g transform="translate(17 12) scale(.87)" stroke="#216694" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M10 18v36a26 9 0 0 0 52 0V18" fill="#dbeefe"/><ellipse cx="36" cy="18" rx="26" ry="9" fill="#fff"/><path d="M10 35a26 9 0 0 0 52 0"/></g>
+<text x="246" y="49" font-size="24" font-weight="700" fill="#216694" text-anchor="end">05</text>
+<text x="22" y="105" font-size="26" font-weight="700" fill="#062f30">光谱库整理</text>
+<g font-size="21" fill="#365759"><text x="22" y="148">合并反射率表</text><text x="22" y="180">按列追溯原始样本</text></g></g>
+<g transform="translate(319 480)">
+<rect width="273" height="206" rx="19" fill="#fff" stroke="#cfe4df"/>
+<g transform="translate(17 12) scale(.87)" stroke="#007961" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M7 59h59M8 50c13 0 15-3 19-21S34 13 39 13s7 28 16 28 7-15 11-19"/><path d="M55 13v20m-6-7 6 7 6-7M48 13h14" stroke="#d8922d" stroke-width="3"/></g>
+<text x="246" y="49" font-size="24" font-weight="700" fill="#007961" text-anchor="end">06</text>
+<text x="22" y="105" font-size="26" font-weight="700" fill="#062f30">光谱特征分析</text>
+<g font-size="21" fill="#365759"><text x="22" y="148">提取红边位置与斜率</text><text x="22" y="180">量化吸收深度和面积</text></g></g>
+<g transform="translate(608 480)">
+<rect width="273" height="206" rx="19" fill="#fff" stroke="#cfe4df"/>
+<g transform="translate(17 12) scale(.87)" stroke="#216694" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 56V27m22 29V13m23 43V31" stroke-width="9" opacity=".2"/><path d="M19 56V17m23 39V26m22 30V10" stroke-width="8"/></g>
+<text x="246" y="49" font-size="24" font-weight="700" fill="#216694" text-anchor="end">07</text>
+<text x="22" y="105" font-size="26" font-weight="700" fill="#062f30">降维与特征选择</text>
+<g font-size="21" fill="#365759"><text x="22" y="148">提取主成分</text><text x="22" y="180">筛选代表性波段</text></g></g>
+<g transform="translate(897 480)">
+<rect width="273" height="206" rx="19" fill="#fff" stroke="#cfe4df"/>
+<g transform="translate(17 12) scale(.87)" stroke="#007961" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-36 36 30)"><rect x="26" y="16" width="20" height="28" rx="4" fill="#d2f4ed"/><path d="M26 30h-5m-17-9h17v18H4zm42 9h5m0-9h17v18H51zM36 16V9m-5 35a5 5 0 0 0 10 0"/></g><path d="M43 56q10-2 15-11m-13 20q15-3 22-17"/></g>
+<text x="246" y="49" font-size="24" font-weight="700" fill="#007961" text-anchor="end">08</text>
+<text x="22" y="105" font-size="26" font-weight="700" fill="#062f30">星地光谱匹配</text>
+<g font-size="21" fill="#365759"><text x="22" y="148">按传感器波段重采样</text><text x="22" y="180">支持自定义波段表</text></g></g>
+</svg>

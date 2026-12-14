@@ -1,0 +1,12 @@
+# 核心依赖
+numpy
+pandas
+scipy
+# Excel 宽表输出（--table-format xlsx）
+openpyxl
+# ICA / PLSR / VIP
+scikit-learn
+# 以下为部分光谱变换的可选依赖，按需安装：
+# PyWavelets    # 小波去噪（DWT）
+# EMD-signal    # 经验模态分解（EMD）
+# vmdpy         # 变分模态分解（VMD）
